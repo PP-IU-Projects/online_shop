@@ -46,3 +46,5 @@ uploads/
 ### Lokale Konfiguration ###
 application-local.properties
 application-dev.properties
+
+*.backup
